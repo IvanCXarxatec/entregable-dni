@@ -1,13 +1,16 @@
 const dniNumber = parseInt(prompt("Introduce el número de tu DNI"));
 const indicatedLetter = prompt("Introduce la letra de tu DNI").trim().toUpperCase();
 
+const minDniNumber = 0;
+const maxDniNumber = 99999999;
+
 const letters = [
     "T", "R", "W", "A", "G", "M", "Y", "F", "P", "D",
     "X", "B", "N", "J", "Z", "S", "Q", "V", "H", "L",
     "C", "K", "E", "T"
 ];
 
-if (dniNumber < 0 || dniNumber > 99999999 || isNaN(dniNumber)) {
+if (dniNumber < minDniNumber || dniNumber > maxDniNumber || isNaN(dniNumber)) {
     console.log("El número de DNI no es válido.");
 } else {
     const remainder = dniNumber % 23;
